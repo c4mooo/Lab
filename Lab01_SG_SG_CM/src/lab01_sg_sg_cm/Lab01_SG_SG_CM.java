@@ -34,7 +34,7 @@ public class Lab01_SG_SG_CM {
         FRANJA = leer.nextLine();
         
     }else { 
-        System.out.println("Numero invalido ");
+        System.out.println("Numero invalido "); //Pueba del push para ver si le sale a mi bb guevara 
     } 
     
     
